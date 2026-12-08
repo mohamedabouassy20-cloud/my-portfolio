@@ -1,0 +1,736 @@
+@import url("https://fonts.googleapis.com/css2?family=Quicksand:wght@300;400;500;600;700&display=swap");
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: "Quicksand", sans-serif;
+}
+header{
+    height: 100vh;
+    /* background: url(img/batan.jpg) center center/cover no-repeat ; */
+    background-image: linear-gradient(rgba(0,0,0,0.6),rgba(0,0,0,0.6)),url(img/batan.jpg)  ;
+}
+.head{
+    
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 100px;
+    padding: 30px;
+    position: fixed;
+        width: 100%;
+       
+}
+
+.head h1{
+    font-size: 20px;
+    font-weight: 900;
+    color: aliceblue;
+    opacity: .5;
+    padding-left: 30px;
+}
+
+.navbar a{
+    margin: 15px;
+    color: #fff;
+    text-decoration: none;
+    padding-right: 30px;
+    
+}
+.navbar a:hover{
+    border-bottom: 1px #fff solid;
+}
+.contant{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    
+   
+}
+/* .contant-right img{
+    width: 450px;
+    opacity: .5;
+    margin-left: 200px;
+    filter: brightness(0.85) contrast(1.1) drop-shadow(-10px 10px 20px rgba(0,0,0,.7));
+    mask-image: linear-gradient(to bottom, black 80%, transparent 100%);
+    margin-top: 100px; */
+    
+.contant-left{
+   justify-content: center;
+   align-items: center;
+   
+   
+    
+    
+}
+.contant-left h3{
+    margin-bottom: 70px;
+    text-align: center;
+    
+    color: #070707;
+    font-size: 40px;
+    font-weight: 500;
+}
+.contant-left h1{
+    text-align: center;
+    margin-bottom: 30px;
+    color: #fdfdfd;
+    font-weight: 900;
+    font-size: 50px;
+}
+.contant-left p{
+    text-align: center;
+        color: #ece6e6;
+        font-size: 30px;
+            font-weight: 600px;
+            margin-top: 60px;
+}
+    
+/* #icon a{
+    color: #fff;
+   
+    padding-left: 30px;
+    padding-top: 30px;
+}
+#icon i{
+    width: 150px;
+    margin: 15px;
+    width: 40px;
+    font-size: 30px;    
+    padding-top: 50px;
+    
+
+} */
+#about{
+    height: 100vh;
+    /* background-color: #6b6666; */
+    background-image: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url(img/dd.jpg) ;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.about-contant{
+    
+   align-items: center;
+   
+    display: flex;
+    flex-direction: column;
+}
+.about-contant h2{
+    font-size: 30px;
+    color: #c7bfbf;
+    margin: 30px;
+    font-weight: 900;
+    font-style: italic;
+    padding: 10px;
+    border: 1px #999191 solid;
+    border-radius: 30px;
+}
+
+
+.about-contant p{
+    margin: 20px auto;
+    width: 50%;
+    align-items: center;
+    line-height: 2; 
+    font-size: 20px;
+    color: #c6c3c3;
+    text-align: center;
+
+}
+.about-contant ol{
+    margin-right: 500px;
+    
+    padding: 10px;
+}
+.about-contant li{
+    padding: 8px;
+    color: #f7f7f7;
+    font-size: 20px;
+    font-weight: 900px;
+}
+.about-contant h3{
+    color: #342b60;
+    font-size: 30px;
+    margin-top: 40px;
+    margin-right: 630px;
+}
+#skill{
+    height: 650px;
+    background-color: #353047;
+    border-radius: 15px;
+   
+}
+
+
+
+.tittel h2{
+    font-size: 35px;
+    font-weight: 800;
+    color: #f6ebeb;
+    text-align: center;
+    padding-top: 20px;
+
+}
+.tittel h2 span{
+    color: #80efb2;
+}
+.tittel hr{
+    width: 15%;
+    margin-left: 640px;
+    margin-bottom: 80px;
+    
+    
+    
+}
+.skill-items img{
+    width: 80px;
+
+}
+.skill-content{
+    background-color: #564592;
+    width: 70%;
+    height: 60%;
+    margin: auto;
+    border-radius: 10px;
+}
+.skill-items{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 20px;
+   text-align: center;
+   padding-top: 55px;
+
+   
+
+}
+.item{
+    
+    background-color: #0c0b0f;
+    padding: 15px 15px;
+    width: 80%;
+    margin: auto;
+    border-radius: 15px;
+    
+    
+}
+.item p{
+    font-size: 20px;
+    color: #fefbfb;
+    font-style: italic;
+}
+.item:hover{
+    background-color: #22202b;
+    border: .5px #fff solid;
+}
+
+#services{
+    height: 100vh;
+   background-color: #a3edc8;
+}
+#services h2{
+    color: #0c0b0f;
+    text-align: center;
+    padding: 30px;
+}
+#services h2 span{
+    color: #158d4d;
+}
+.tittel1 hr{
+    width: 300px;
+    margin-left: 600px;
+    margin-bottom: 60px;
+}
+.service-items{
+    /* background-color: #564592; */
+    width: 70%;
+    height: 70%;
+    margin: auto;
+    padding-top: 50px;
+    
+}
+.service-items{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 30px;
+    
+}
+.service-item img{
+    width: 80px;
+    padding-bottom: 15px;
+    padding-top: 10px;
+}
+.service-item h3{
+    font-size: 20px;
+    color: #9d84f9;
+    padding-bottom: 17px;
+    
+}
+.service-item p{
+    font-size: 15px;
+    color: #acabad;
+    text-indent: 20px;
+}
+.service-item{
+    text-align: center;
+    background-color: #eef0ef;
+    border-radius: 25px;
+}
+.service-item:hover{
+    background-color: #b1fac3;
+    border: #fff 1px solid;
+    
+}
+#portfolio{
+    
+    height: 120vh;
+    background-color: #3b3356;
+    padding: 20px 0 30px 30px;
+    
+}
+.tittel2{
+    
+    display: flex;
+    justify-content: center;
+    text-align: center;
+   margin: 40px;
+   
+
+}
+.tittel2 img{
+    width: 60px;
+    
+}
+.tittel2 h2{
+    font-size: 30px;
+    font-weight: 800;
+    padding-top: 14px;
+    padding-left: 30px;
+    color: #f6ebeb;
+    
+}
+.tittel2 h2 span{
+    color: #277ccb;
+}
+/* .por-item img{
+    width: 200px;
+    max-height: 200px;
+    box-shadow: #0c0b0f ;
+    
+    padding-top: 20px;
+    margin-top: 30px; */
+    
+
+.por-item video{
+    width: 200px;
+    height: 150px;
+    padding-top: 10px;
+}
+.por-con{
+    width: 100%;
+    
+   margin: auto;
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 50px;
+    text-align: center;
+    align-items: center;
+}
+.por-item{
+    padding: auto;
+    justify-content: center;
+    background-color: #2b2135;
+    border-radius: 10px;
+    align-items: center;
+    width: 400px;
+    height: 230px;
+    
+}
+#portfolio a{
+    width: 30%;
+   margin-left: 40%;
+   margin-bottom: 30px;
+    color: #fff;
+    text-decoration: none;
+    background-color: #141c07;
+    border: 1px #fff solid;
+    border-radius: 15px;
+    padding: 15px;
+    font-size: 18px;
+}
+#portfolio a:hover{
+    color: #090909;
+    background-color: #fff;
+}
+#portfolio .link{
+    margin-top: 50px;
+}
+.por-item h3{
+    font-size: 20px;
+    
+    padding: 15px 0;
+    color: #e4e2e2;
+    background-color: #151c0b18;
+    width: 50%;
+    height: 60px;
+    margin-top: 20px;
+    margin: auto;
+    border: 1px #fff solid;
+    border-radius: 15px;
+    /* border-bottom: 1px solid #fff; */
+    
+}
+/* .por-item a{
+    color: #090909;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: 800;
+    background-color: #869fb7;
+    padding: 15px 10px;
+    border-radius: 15px;
+    
+}
+.por-item a:hover{
+    font-size: 15px;
+    color: #141c07;
+    background-color: #d2e1be;
+    
+} */
+#contact{
+    height: 50vh;
+    background-color: #ddece4;
+    
+}
+.tittel3 h2{
+    text-align: center;
+    color: #102718;
+    font-size: 40px;
+    padding: 60px 0;
+}
+.contact_icon{
+    display: grid;
+    justify-content: center;
+    /* align-items: center; */
+    
+}
+.shocial{
+    padding-bottom: 20px;
+}
+.shocial i{
+    font-size: 40px;
+    
+}
+.shocial a{
+    text-decoration: none;
+    font-size: 30px;
+    font-weight: bold;
+    padding: 10px;
+    color: #ffffff;
+    margin-left: 20px;
+    background-color: #181b1a6d;
+    border: 1px #fff solid;
+    border-radius: 10px;
+
+}
+.shocial a:hover{
+    background-color: #Fff;
+    color: #0c0b0f;
+}
+
+/* responsive */
+/* =========================================================
+   RESPONSIVE - ضيف الكود ده في آخر ملف stayle.css
+   ========================================================= */
+
+/* عشان الفيديوهات والصور ما تطلعش بره الشاشة */
+img,
+video {
+    max-width: 100%;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+/* ---------------------------------------------------------
+   Tablet (لحد 1024px)
+   --------------------------------------------------------- */
+@media (max-width: 1024px) {
+
+    /* Header */
+    .head {
+        padding: 20px;
+    }
+
+    .head h1 {
+        font-size: 18px;
+        padding-left: 10px;
+    }
+
+    .navbar a {
+        margin: 8px;
+        padding-right: 10px;
+    }
+
+    /* Home */
+    .contant-left h3 {
+        font-size: 32px;
+        margin-bottom: 50px;
+    }
+
+    .contant-left h1 {
+        font-size: 42px;
+    }
+
+    .contant-left p {
+        font-size: 26px;
+        margin-top: 40px;
+    }
+
+    /* About */
+    #about {
+        height: auto;
+        min-height: 100vh;
+        padding: 100px 20px 60px;
+    }
+
+    .about-contant p {
+        width: 80%;
+    }
+
+    .about-contant h2 {
+        font-size: 26px;
+        text-align: center;
+    }
+
+    .about-contant h3 {
+        margin-right: 0;
+        text-align: center;
+    }
+
+    .about-contant ol {
+        margin-right: 0;
+    }
+
+    /* Portfolio */
+    #portfolio {
+        height: auto;
+        padding: 20px 20px 50px;
+    }
+
+    .por-con {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 30px;
+        justify-items: center;
+    }
+
+    .por-item {
+        width: 100%;
+        max-width: 400px;
+        height: auto;
+        padding-bottom: 20px;
+    }
+
+    .por-item video {
+        width: 90%;
+        height: auto;
+        aspect-ratio: 16 / 9;
+    }
+
+    #portfolio a {
+        display: inline-block;
+        width: auto;
+        margin-left: 0;
+    }
+
+    #portfolio .link {
+        text-align: center;
+    }
+
+    /* Contact */
+    #contact {
+        height: auto;
+        min-height: 50vh;
+        padding-bottom: 50px;
+    }
+}
+
+/* ---------------------------------------------------------
+   Mobile (لحد 768px)
+   --------------------------------------------------------- */
+@media (max-width: 768px) {
+
+    /* Header: الاسم فوق واللينكات تحته */
+    .head {
+        flex-direction: column;
+        height: auto;
+        padding: 12px 10px;
+        gap: 6px;
+        background-color: rgba(0, 0, 0, 0.75);
+        z-index: 100;
+    }
+
+    .head h1 {
+        font-size: 16px;
+        padding-left: 0;
+        opacity: .8;
+    }
+
+    .navbar {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .navbar a {
+        margin: 4px 8px;
+        padding-right: 0;
+        font-size: 14px;
+    }
+
+    /* Home */
+    header {
+        height: auto;
+        min-height: 100vh;
+    }
+
+    .contant {
+        padding: 120px 20px 40px;
+    }
+
+    .contant-left h3 {
+        font-size: 24px;
+        margin-bottom: 30px;
+    }
+
+    .contant-left h1 {
+        font-size: 30px;
+        margin-bottom: 20px;
+    }
+
+    .contant-left p {
+        font-size: 20px;
+        margin-top: 30px;
+    }
+
+    /* About */
+    #about {
+        padding: 40px 15px 50px;
+    }
+
+    .about-contant h2 {
+        font-size: 20px;
+        margin: 20px 0;
+    }
+
+    .about-contant p {
+        width: 100%;
+        font-size: 16px;
+        line-height: 1.8;
+    }
+
+    .about-contant h3 {
+        font-size: 24px;
+        margin-top: 25px;
+    }
+
+    .about-contant li {
+        font-size: 17px;
+    }
+
+    /* Portfolio: عمود واحد */
+    .tittel2 {
+        margin: 20px 0;
+    }
+
+    .tittel2 img {
+        width: 45px;
+    }
+
+    .tittel2 h2 {
+        font-size: 24px;
+        padding-left: 15px;
+        padding-top: 8px;
+    }
+
+    .por-con {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .por-item {
+        max-width: 100%;
+    }
+
+    .por-item h3 {
+        width: 70%;
+        height: auto;
+        font-size: 18px;
+    }
+
+    #portfolio a {
+        font-size: 16px;
+        padding: 12px 18px;
+    }
+
+    /* Contact */
+    .tittel3 h2 {
+        font-size: 30px;
+        padding: 40px 0 30px;
+    }
+
+    .shocial {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .shocial i {
+        font-size: 32px;
+    }
+
+    .shocial a {
+        font-size: 18px;
+        margin-left: 12px;
+    }
+}
+
+/* ---------------------------------------------------------
+   Small phones (لحد 480px)
+   --------------------------------------------------------- */
+@media (max-width: 480px) {
+    .contant-left h3 {
+        font-size: 20px;
+    }
+
+    .contant-left h1 {
+        font-size: 24px;
+    }
+
+    .contant-left p {
+        font-size: 18px;
+    }
+
+    .about-contant h2 {
+        font-size: 17px;
+        border-radius: 20px;
+    }
+
+    .about-contant p {
+        font-size: 15px;
+    }
+
+    .shocial a {
+        font-size: 15px;
+        padding: 8px;
+    }
+
+    .shocial i {
+        font-size: 28px;
+    }
+}
+
+    
+
